@@ -1,4 +1,4 @@
-@ import "tailw
+@import "tailwindcss";
 
 :root {
   --text: #6b6375;
@@ -296,3 +296,7 @@ code {
     border-right-color: var(--border);
   }
 }
+@player componnts{
+  .cards{
+    @player
+} 
