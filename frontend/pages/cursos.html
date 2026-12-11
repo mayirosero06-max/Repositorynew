@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cursos | Gestión de ambientes e instructores</title><link rel="stylesheet" href="/src/style.css"></head>
+<body class="flex min-h-screen flex-col"><a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header"><div class="site-header-inner"><a class="brand" href="/">Gestión de ambientes e instructores</a>
+<nav aria-label="Menú principal"><ul class="nav-list"><li><a class="nav-link "  href="/">Inicio</a></li><li><a class="nav-link nav-link-active" aria-current="page" href="/pages/cursos.html">Cursos</a></li><li><a class="nav-link "  href="/pages/disponibilidad.html">Disponibilidad</a></li><li><a class="nav-link "  href="/pages/municipios.html">Municipios</a></li><li><a class="nav-link "  href="/pages/asignacion.html">Asignación</a></li></ul></nav></div></header>
+<main id="contenido" class="page-container flex-1"><div class="mb-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Oferta formativa</p><h1>Consulta de cursos</h1><p class="text-muted">Filtra la programación de cursos, ambientes e instructores.</p></div>
+<section class="card mb-6"><h2 class="mt-0">Filtros de búsqueda</h2><form class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" onsubmit="event.preventDefault(); const q=document.querySelector('#buscar').value.toLowerCase(); document.querySelectorAll('#cursos tbody tr').forEach(r=>r.hidden=!r.innerText.toLowerCase().includes(q));">
+<label class="field"><span class="field-label">Buscar ficha o programa</span><input id="buscar" type="search" placeholder="Ej. 100001" /></label>
+<label class="field"><span class="field-label">Municipio</span><select id="municipio"><option>Todos</option><option>Puerto Asís</option><option>Mocoa</option><option>Orito</option></select></label>
+<label class="field"><span class="field-label">Programa</span><select><option>Todos</option><option>Análisis y Desarrollo de Software</option><option>Gestión Empresarial</option><option>Acuicultura</option></select></label>
+<label class="field"><span class="field-label">Instructor</span><select><option>Todos</option><option>Karol Montenegro</option><option>Juan Vásquez</option><option>Nestith Galarcio</option></select></label>
+<div class="sm:col-span-2 lg:col-span-4"><button class="btn-primary" type="submit">Aplicar búsqueda</button> <button class="btn-secondary" type="reset" onclick="document.querySelectorAll('#cursos tbody tr').forEach(r=>r.hidden=false)">Limpiar</button></div>
+</form></section>
+<section><h2>Resultados</h2><div class="table-wrap"><table id="cursos" class="data-table"><caption class="p-3 text-left font-semibold">Cursos programados</caption><thead><tr><th>Ficha</th><th>Programa</th><th>Municipio</th><th>Sede</th><th>Ambiente</th><th>Instructor</th><th>Horario</th></tr></thead><tbody>
+<tr><td>100001</td><td>Análisis y Desarrollo de Software</td><td>Puerto Asís</td><td>CAAA - 2</td><td>103</td><td>Karol Montenegro</td><td>Lunes y miércoles · 06:00–12:00</td></tr>
+<tr><td>100002</td><td>Gestión Empresarial</td><td>Orito</td><td>CAAA - 1</td><td>102</td><td>Juan Vásquez</td><td>Martes y jueves · 07:00–12:00</td></tr>
+<tr><td>100003</td><td>Acuicultura</td><td>Mocoa</td><td>CAAA - 3</td><td>101</td><td>Nestith Galarcio</td><td>Viernes · 08:00–12:00</td></tr>
+</tbody></table></div></section></main>
+<footer class="site-footer">Centro Agroforestal y Acuícola Arapaima · SENA Regional Putumayo</footer></body></html>

@@ -1,0 +1,12 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Equivalencias Tailwind y CSS</title><link rel="stylesheet" href="/src/style.css"></head><body class="flex min-h-screen flex-col"><a class="skip-link" href="#contenido">Saltar al contenido</a><header class="site-header"><div class="site-header-inner"><a class="brand" href="/">Gestión de ambientes e instructores</a><a class="nav-link" href="/">Volver al portal</a></div></header><main id="contenido" class="page-container flex-1"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Documentación técnica</p><h1>Diez equivalencias entre Tailwind CSS y CSS</h1><p class="mb-6 text-muted">Estas son diez clases de utilidad usadas en el portal y la regla CSS que representan.</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Clase Tailwind</th><th>CSS equivalente</th><th>Uso en el proyecto</th></tr></thead><tbody>
+<tr><td><code>flex</code></td><td><code>display: flex;</code></td><td>Distribución flexible del encabezado.</td></tr>
+<tr><td><code>grid</code></td><td><code>display: grid;</code></td><td>Grilla de disponibilidad.</td></tr>
+<tr><td><code>grid-cols-7</code></td><td><code>grid-template-columns: repeat(7, minmax(0, 1fr));</code></td><td>Siete columnas de la disponibilidad.</td></tr>
+<tr><td><code>gap-4</code></td><td><code>gap: 1rem;</code></td><td>Separación entre tarjetas y campos.</td></tr>
+<tr><td><code>p-4</code></td><td><code>padding: 1rem;</code></td><td>Espaciado interno de tarjetas.</td></tr>
+<tr><td><code>rounded-lg</code></td><td><code>border-radius: 0.5rem;</code></td><td>Esquinas de campos y botones.</td></tr>
+<tr><td><code>bg-primary</code></td><td><code>background-color: #0f766e;</code></td><td>Color principal definido en <code>@theme</code>.</td></tr>
+<tr><td><code>text-white</code></td><td><code>color: #fff;</code></td><td>Texto del encabezado y botones.</td></tr>
+<tr><td><code>hover:bg-primary-dark</code></td><td><code>:hover { background-color: #115e59; }</code></td><td>Estado hover del menú y botones.</td></tr>
+<tr><td><code>md:flex-row</code></td><td><code>@media (min-width: 48rem) { flex-direction: row; }</code></td><td>Encabezado adaptable en pantallas medianas.</td></tr>
+</tbody></table></div></main><footer class="site-footer">Centro Agroforestal y Acuícola Arapaima · SENA Regional Putumayo</footer></body></html>

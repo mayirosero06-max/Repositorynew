@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asignación | Gestión de ambientes e instructores</title><link rel="stylesheet" href="/src/style.css"></head>
+<body class="flex min-h-screen flex-col"><a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header"><div class="site-header-inner"><a class="brand" href="/">Gestión de ambientes e instructores</a>
+<nav aria-label="Menú principal"><ul class="nav-list"><li><a class="nav-link "  href="/">Inicio</a></li><li><a class="nav-link "  href="/pages/cursos.html">Cursos</a></li><li><a class="nav-link "  href="/pages/disponibilidad.html">Disponibilidad</a></li><li><a class="nav-link "  href="/pages/municipios.html">Municipios</a></li><li><a class="nav-link nav-link-active" aria-current="page" href="/pages/asignacion.html">Asignación</a></li></ul></nav></div></header>
+<main id="contenido" class="page-container flex-1"><div class="mb-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Programación académica</p><h1>Asignación de ambientes e instructores</h1><p class="text-muted">Completa los datos del curso y la franja horaria.</p></div>
+<form class="card space-y-6" id="form-asignacion">
+<fieldset class="grid gap-4 rounded-xl border border-line p-4 sm:grid-cols-2"><legend class="px-2 font-bold">Curso y ubicación</legend>
+<label class="field"><span class="field-label">Ficha</span><select required><option value="">Selecciona una ficha</option><option>100001 · Análisis y Desarrollo de Software</option><option>100002 · Gestión Empresarial</option><option>100003 · Acuicultura</option></select></label>
+<label class="field"><span class="field-label">Municipio</span><select required><option value="">Selecciona un municipio</option><option>Puerto Asís</option><option>Mocoa</option><option>Orito</option><option>Puerto Caicedo</option></select></label>
+<label class="field"><span class="field-label">Sede</span><select required><option value="">Selecciona una sede</option><option>CAAA - 1</option><option>CAAA - 2</option><option>CAAA - 3</option></select></label>
+<label class="field"><span class="field-label">Ambiente</span><select required><option value="">Selecciona un ambiente</option><option>101</option><option>102</option><option>103</option></select></label></fieldset>
+<fieldset class="grid gap-4 rounded-xl border border-line p-4 sm:grid-cols-2"><legend class="px-2 font-bold">Instructor y horario</legend>
+<label class="field"><span class="field-label">Instructor</span><select required><option value="">Selecciona instructor</option><option>Karol Montenegro</option><option>Nestith Galarcio</option><option>Juan Vásquez</option></select></label>
+<label class="field"><span class="field-label">Día</span><select required><option value="">Selecciona día</option><option>Lunes</option><option>Martes</option><option>Miércoles</option><option>Jueves</option><option>Viernes</option><option>Sábado</option></select></label>
+<label class="field"><span class="field-label">Hora de inicio</span><input type="time" min="06:00" max="23:30" step="1800" required /></label>
+<label class="field"><span class="field-label">Hora de finalización</span><input type="time" min="06:30" max="23:59" step="1800" required /></label></fieldset>
+<p id="resultado-asignacion" class="text-sm text-muted" aria-live="polite">Los campos marcados son obligatorios.</p><div class="flex flex-wrap justify-end gap-3"><button type="reset" class="btn-secondary">Limpiar</button><button type="submit" class="btn-primary">Guardar asignación</button></div></form>
+<script>document.querySelector('#form-asignacion').addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;if(!f.reportValidity())return;document.querySelector('#resultado-asignacion').textContent='Datos validados correctamente. Esta demostración no guarda información en un servidor.';});</script></main>
+<footer class="site-footer">Centro Agroforestal y Acuícola Arapaima · SENA Regional Putumayo</footer></body></html>
